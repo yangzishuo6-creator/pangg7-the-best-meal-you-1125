@@ -1,8 +1,8 @@
-# Write the contest entry to the configured output path.
+# Write the single-sentence contest entry as UTF-8 with a trailing newline.
 import os
 from pathlib import Path
 
-TEXT = "The best meal I ever had was hot corned beef on rye the day Grandma got divorced, when we sat on the courthouse steps and she snapped her ring box shut on a dripping half-sour."
+TEXT = "The best meal I ever had was fried bologna on white bread, crisp at the edges, the day Mom read my report card and used it to fan the smoke alarm."
 
 
 def main():
